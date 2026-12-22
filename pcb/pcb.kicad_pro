@@ -416,7 +416,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "#PWR5-12,J1-3",
+    "used_designators": "SW1-88,#PWR13-20,D1-88,U1,C1-10",
     "variants": []
   },
   "sheets": [
@@ -439,6 +439,14 @@
     [
       "d5827173-a1a7-4201-a2fb-fd98d133e4b1",
       "HDMI-1"
+    ],
+    [
+      "e0fadac7-9d34-49fb-bb35-7c839ae0d9a4",
+      "keyboard"
+    ],
+    [
+      "aa67cbd3-862a-44dd-b923-4b947e2da2ff",
+      "controller"
     ]
   ],
   "text_variables": {},
