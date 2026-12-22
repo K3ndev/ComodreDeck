@@ -234,7 +234,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -416,7 +416,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "H1,#PWR1-33",
+    "used_designators": "#PWR5-12,J1-3",
     "variants": []
   },
   "sheets": [
@@ -427,6 +427,18 @@
     [
       "e4a2bf3f-5e97-4fb8-a998-5c89e870fb86",
       "core"
+    ],
+    [
+      "224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd",
+      "USB-hub"
+    ],
+    [
+      "96d74015-dd8f-46a2-9143-14262b45c344",
+      "HDMI-0"
+    ],
+    [
+      "d5827173-a1a7-4201-a2fb-fd98d133e4b1",
+      "HDMI-1"
     ]
   ],
   "text_variables": {},

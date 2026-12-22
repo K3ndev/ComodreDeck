@@ -1,0 +1,3 @@
+[submodule "pcb/dependencies/Raspberry-Pi-Compute-Module-KiCad"]
+	path = pcb/dependencies/Raspberry-Pi-Compute-Module-KiCad
+	url = https://github.com/Supercookiegaming/Raspberry-Pi-Compute-Module-KiCad
