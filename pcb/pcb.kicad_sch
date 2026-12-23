@@ -246,7 +246,7 @@
 		(uuid "f49e6d70-94e9-42fa-8679-12ee08a222f4")
 	)
 	(sheet
-		(at 113.03 20.32)
+		(at 105.41 17.78)
 		(size 25.4 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -262,7 +262,7 @@
 		)
 		(uuid "224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd")
 		(property "Sheetname" "USB-hub"
-			(at 113.03 19.6084 0)
+			(at 105.41 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -273,7 +273,7 @@
 			)
 		)
 		(property "Sheetfile" "HUB.kicad_sch"
-			(at 113.03 48.8446 0)
+			(at 105.41 46.3046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
