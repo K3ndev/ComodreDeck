@@ -16,6 +16,28 @@
 		)
 		(uuid "3f2ded7a-0f7c-4c6a-a14e-c7c9188e0a78")
 	)
+	(hierarchical_label "key-"
+		(shape input)
+		(at 228.6 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "538f8038-6f0f-444b-bde6-735fc5de1cea")
+	)
+	(hierarchical_label "key+"
+		(shape input)
+		(at 228.6 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e48ce9d-f33a-406d-ba6b-a69123ef21ca")
+	)
 	(hierarchical_label "USB2_2_-"
 		(shape input)
 		(at 203.2 158.75 180)
@@ -171,6 +193,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "key+" input
+			(at 228.6 140.97 0)
+			(uuid "452f46a1-be87-4ec4-8fae-687dd01d4413")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "key-" input
+			(at 228.6 143.51 0)
+			(uuid "e8b8a3be-a6eb-4dcd-a86f-6d6605c1ffb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

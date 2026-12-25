@@ -237,6 +237,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -284,8 +285,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -294,6 +295,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -440,7 +442,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "U5-7,#PWR5-6,#PWR9-12,#PWR23,#PWR42-56,Y2-4,C15-20,J1,J3,J5-8,R6-8",
+    "used_designators": "#PWR5-6,#PWR9-12,#PWR23,#PWR42-62,C15-22,J1,J3,J5-9,R6-9,U5-7,Y2-4",
     "variants": []
   },
   "sheets": [
