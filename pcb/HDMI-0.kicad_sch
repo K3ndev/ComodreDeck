@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "52bc44ad-0199-4392-85a7-21edd034251e")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols
 		(symbol "Connector:HDMI_A"
 			(exclude_from_sim no)

@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "97a26116-2c9f-422c-9d50-582f4902136c")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols
 		(symbol "Device:D_Small"
 			(pin_numbers
@@ -4562,17 +4562,6 @@
 			(justify left)
 		)
 		(uuid "63d832f7-6031-4130-a17e-876b7f23260d")
-	)
-	(hierarchical_label "Key-USB+"
-		(shape input)
-		(at 57.9528 238.4613 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c9bcd19-3f2b-40b4-9eea-002ddf59386d")
 	)
 	(hierarchical_label "Key-USB+"
 		(shape input)

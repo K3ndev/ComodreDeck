@@ -440,7 +440,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "U2-4,R1-5,J4,#PWR14-17,#PWR19,#PWR21,#PWR24-25,#PWR32-41,Y1,CN1,C10-14,FL1",
+    "used_designators": "U4,#PWR22-23,#PWR26-31",
     "variants": []
   },
   "sheets": [
@@ -459,10 +459,6 @@
     [
       "96d74015-dd8f-46a2-9143-14262b45c344",
       "HDMI-0"
-    ],
-    [
-      "d5827173-a1a7-4201-a2fb-fd98d133e4b1",
-      "HDMI-1"
     ],
     [
       "e0fadac7-9d34-49fb-bb35-7c839ae0d9a4",
