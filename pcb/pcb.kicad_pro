@@ -440,7 +440,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "U4,#PWR22-23,#PWR26-31",
+    "used_designators": "U5-7,#PWR5-6,#PWR9-12,#PWR23,#PWR42-56,Y2-4,C15-20,J1,J3,J5-8,R6-8",
     "variants": []
   },
   "sheets": [
@@ -454,11 +454,15 @@
     ],
     [
       "224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd",
-      "USB-hub"
+      "MAIN-HUB"
     ],
     [
       "96d74015-dd8f-46a2-9143-14262b45c344",
       "HDMI-0"
+    ],
+    [
+      "d5c59864-de45-40d6-94dd-e97eef5016db",
+      "USB_hub-1"
     ],
     [
       "e0fadac7-9d34-49fb-bb35-7c839ae0d9a4",
@@ -467,6 +471,10 @@
     [
       "aa67cbd3-862a-44dd-b923-4b947e2da2ff",
       "controller"
+    ],
+    [
+      "879e6134-1f93-4e11-b4f0-a41b738cedf3",
+      "USB_hub-2"
     ]
   ],
   "text_variables": {},

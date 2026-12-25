@@ -5,4 +5,180 @@
 	(uuid "0ebb9bbb-7f11-408f-9c57-f45df0a2ec53")
 	(paper "A3")
 	(lib_symbols)
+	(hierarchical_label "USB2_2_+"
+		(shape input)
+		(at 203.2 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f2ded7a-0f7c-4c6a-a14e-c7c9188e0a78")
+	)
+	(hierarchical_label "USB2_2_-"
+		(shape input)
+		(at 203.2 158.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad40e071-27a1-41d1-ab6c-5cd9c00f122e")
+	)
+	(hierarchical_label "USB2_1_-"
+		(shape input)
+		(at 203.2 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cc533e40-91db-4c8f-82cd-ab88f1b2c4e3")
+	)
+	(hierarchical_label "USB2_1_+"
+		(shape input)
+		(at 203.2 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dd083637-ff96-4354-b42a-70d68435adec")
+	)
+	(sheet
+		(at 203.2 154.94)
+		(size 26.67 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "879e6134-1f93-4e11-b4f0-a41b738cedf3")
+		(property "Sheetname" "USB_hub-2"
+			(at 203.2 154.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_hub-2.kicad_sch"
+			(at 203.2 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Host-USB+" input
+			(at 203.2 156.21 180)
+			(uuid "9ddb4c52-59d7-4406-bfff-07b56de1bd1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Host-USB-" input
+			(at 203.2 158.75 180)
+			(uuid "7c7edb65-7ad9-40d6-bf5b-28a5872ee4b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 139.7)
+		(size 25.4 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d5c59864-de45-40d6-94dd-e97eef5016db")
+		(property "Sheetname" "USB_hub-1"
+			(at 203.2 138.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_hub-1.kicad_sch"
+			(at 203.2 145.3646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Host-USB+" input
+			(at 203.2 140.97 180)
+			(uuid "ea385b47-0ba4-4b36-9529-7702e37e97fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Host-USB-" input
+			(at 203.2 143.51 180)
+			(uuid "9e9cba68-7ecd-4512-9741-e1f35bc207fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd"
+					(page "5")
+				)
+			)
+		)
+	)
 )

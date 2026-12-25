@@ -141,7 +141,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "224a18f8-f8fb-4bd5-bbe2-8fdb27febfcd")
-		(property "Sheetname" "USB-hub"
+		(property "Sheetname" "MAIN-HUB"
 			(at 105.41 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
