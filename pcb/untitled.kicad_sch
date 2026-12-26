@@ -9620,16 +9620,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 185.42) (xy 128.27 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ad90070-20b6-474a-a05f-a36b8feac248")
-	)
-	(wire
-		(pts
 			(xy 128.27 157.48) (xy 130.81 157.48)
 		)
 		(stroke
@@ -9800,16 +9790,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 180.34) (xy 128.27 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29bd3b6e-7fe6-4b1a-a22c-1a3468e822f3")
-	)
-	(wire
-		(pts
 			(xy 267.97 83.82) (xy 270.51 83.82)
 		)
 		(stroke
@@ -9877,16 +9857,6 @@
 			(type default)
 		)
 		(uuid "309fa7f4-2643-4c45-9d86-a794ce013160")
-	)
-	(wire
-		(pts
-			(xy 137.16 187.96) (xy 128.27 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3301ba42-5564-48bd-be81-e4dba25de900")
 	)
 	(wire
 		(pts
@@ -10157,16 +10127,6 @@
 			(type default)
 		)
 		(uuid "5767b6ce-2c6d-4e48-bf47-645c9a1b7b22")
-	)
-	(wire
-		(pts
-			(xy 137.16 182.88) (xy 128.27 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "577f5c5f-52e3-4917-859c-f08cd221a9e7")
 	)
 	(wire
 		(pts
@@ -13311,85 +13271,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 137.16 182.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6c449614-2793-4223-b192-4f811147c5e4")
-		(property "Reference" "#PWR?"
-			(at 133.35 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 140.97 182.8799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 137.16 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60ecf8ab-1683-47f1-9e89-e5e3b40aec17")
-		)
-		(instances
-			(project "pcb"
-				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/e4a2bf3f-5e97-4fb8-a998-5c89e870fb86"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 165.1 229.87 270)
 		(unit 1)
@@ -14387,85 +14268,6 @@
 			(project "pcb"
 				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/e4a2bf3f-5e97-4fb8-a998-5c89e870fb86"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 137.16 180.34 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ba5b99b-38dd-42d3-9b51-ae2064e70d76")
-		(property "Reference" "#PWR022"
-			(at 133.35 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 140.97 180.3399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 137.16 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60ecf8ab-1683-47f1-9e89-e5e3b40aec18")
-		)
-		(instances
-			(project "pcb"
-				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/e4a2bf3f-5e97-4fb8-a998-5c89e870fb86"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)

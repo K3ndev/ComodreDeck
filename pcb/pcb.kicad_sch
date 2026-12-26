@@ -292,6 +292,52 @@
 		)
 	)
 	(sheet
+		(at 86.36 33.02)
+		(size 44.45 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a71c59a-429d-4e19-880c-0cb109beabc3")
+		(property "Sheetname" "POWER"
+			(at 86.36 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 86.36 52.6546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 128.27 137.16)
 		(size 16.51 30.48)
 		(exclude_from_sim no)

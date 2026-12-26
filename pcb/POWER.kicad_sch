@@ -1,0 +1,54 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "37e159dd-39e7-4f43-b9b6-dd7a37c9a7ab")
+	(paper "A3")
+	(lib_symbols)
+	(sheet
+		(at 82.55 48.26)
+		(size 45.72 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e51d362f-a956-4f51-b825-fd092d8028f8")
+		(property "Sheetname" "aku"
+			(at 82.55 47.5484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "batteries.kicad_sch"
+			(at 82.55 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/5a71c59a-429d-4e19-880c-0cb109beabc3"
+					(page "10")
+				)
+			)
+		)
+	)
+)
