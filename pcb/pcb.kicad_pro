@@ -490,7 +490,7 @@
         "uuid": "1e19c499-eff7-4209-916e-6c43423c9fbc"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U9-10,C24-45,L1,D90,#PWR11,#PWR73-83,R14-24,Q1-2",
     "variants": []
   },
   "sheets": [
@@ -533,6 +533,10 @@
     [
       "e51d362f-a956-4f51-b825-fd092d8028f8",
       "aku"
+    ],
+    [
+      "e1ee8b50-0c3a-4b97-b173-5c34f505507c",
+      "usb-c"
     ]
   ],
   "text_variables": {},

@@ -6,6 +6,52 @@
 	(paper "A3")
 	(lib_symbols)
 	(sheet
+		(at 175.26 48.26)
+		(size 38.1 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e1ee8b50-0c3a-4b97-b173-5c34f505507c")
+		(property "Sheetname" "usb-c"
+			(at 175.26 47.5484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power-in.kicad_sch"
+			(at 175.26 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/1e19c499-eff7-4209-916e-6c43423c9fbc/5a71c59a-429d-4e19-880c-0cb109beabc3"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 82.55 48.26)
 		(size 45.72 17.78)
 		(exclude_from_sim no)
